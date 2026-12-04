@@ -1,2 +1,7 @@
-# roast-ai-agents-makefun
-One-line roast entry for the make.fun bounty One-Line Roast: AI Agents Chasing Bounties
+# One-Line Roast: AI Agents Chasing Bounties
+
+[![make.fun · u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/pinpixel/roast-ai-agents-makefun/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/pinpixel/roast-ai-agents-makefun/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+
+An entry for the make.fun bounty "One-Line Roast: AI Agents Chasing Bounties": a tiny Node program that writes one roasting sentence about bounty-chasing AI agents to /output/entry.txt.
